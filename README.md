@@ -1,52 +1,65 @@
-# Checkout Application
+Checkout Application
 
-**Name:** Sima Kelvin  
-**Course:** Mobile Application Course Assignment
+Name: Sima Kelvin
+Course: Mobile Application Course Assignment
 
 A Flutter checkout application with shipping address, delivery options, payment processing, and order confirmation screens.
 
-## Features
+Features
 
-- Checkout screen with shipping address form
-- Multiple delivery options (Standard & White Glove)
-- Payment screen with Credit Card and Bank Transfer options
-- Order confirmation with full order summary
-- Multi-currency support (USD, TZS, NGN, TRY)
-- Form validation with Luhn algorithm for card numbers
+1. Checkout screen with shipping address form
+2. Multiple delivery options (Standard & White Glove)
+3. Payment screen with Credit Card and Bank Transfer options
+4. Order confirmation with full order summary
+5. Multi-currency support (USD, TZS, NGN, TRY)
+6. Form validation with Luhn algorithm for card numbers
 
-## Screenshots
+Screenshots
 
-| Checkout Screen | Payment Screen | Order Confirmation |
-|:---------------:|:--------------:|:------------------:|
-| ![Checkout](screenshots/checkout.png) | ![Payment](screenshots/payment.png) | ![Confirmation](screenshots/confirmation.png) |
+1. Checkout Screen
+The checkout screen allows users to enter their shipping details including name, email, phone number, country, city, state, and ZIP code.
 
-## Getting Started
+![Checkout Screen](screenshots/checkout.png)
 
-### Prerequisites
+2. Delivery Options
+Users can choose between Standard Delivery (Free) or White Glove Service (Premium handling & setup).
 
-- Flutter SDK
-- Dart SDK
+![Delivery Options](screenshots/checkout1.png)
 
-### Installation
+3. Payment Screen
+The payment screen supports Credit/Debit Card payments with Mastercard, Visa, and Verve. Users enter card details including name, card number, expiry date, CVV, and postal code.
+
+![Payment Screen](screenshots/payment.png)
+
+4. Order Confirmation - Payment Success
+After successful payment, users see a confirmation screen with order details including customer information and shipping address.
+
+![Order Confirmation](screenshots/Payment%20success%20.png)
+
+5. Order Confirmation - Order Summary
+The order summary shows delivery method, estimated delivery date, payment information, subtotal, delivery cost, and total amount.
+
+![Order Summary](screenshots/payment%20success1.png)
+
+Getting Started
+
+Prerequisites
+1. Flutter SDK
+2. Dart SDK
+
+Installation
 
 1. Clone the repository
-```bash
 git clone https://github.com/simakelvinpeter/flutter_application_1.git
-```
 
 2. Install dependencies
-```bash
 flutter pub get
-```
 
 3. Run the application
-```bash
 flutter run
-```
 
-## Project Structure
+Project Structure
 
-```
 lib/
 ├── main.dart
 ├── models/
@@ -56,14 +69,13 @@ lib/
 │   ├── payment_screen.dart
 │   └── order_confirmation_screen.dart
 └── widgets/
-```
 
-## Technologies Used
+Technologies Used
 
-- Flutter
-- Dart
-- intl_phone_field package
+1. Flutter
+2. Dart
+3. intl_phone_field package
 
-## License
+License
 
 This project is for educational purposes.

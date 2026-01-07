@@ -235,12 +235,21 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
   }
 
   Widget _buildContinueButton() {
-    return ElevatedButton(
-      style: ElevatedButton.styleFrom(
-        padding: const EdgeInsets.symmetric(vertical: 14),
+    return SizedBox(
+      width: double.infinity,
+      height: 50,
+      child: ElevatedButton(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: Theme.of(context).colorScheme.primary,
+          foregroundColor: Colors.white,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+        ),
+        onPressed: _handleContinue,
+        child: const Text(
+          "Continue to Payment",
+          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+        ),
       ),
-      onPressed: _handleContinue,
-      child: const Text("Continue to Payment"),
     );
   }
 
